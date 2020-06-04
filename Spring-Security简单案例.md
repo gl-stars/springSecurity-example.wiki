@@ -236,3 +236,6 @@ sse:
 <font color="red">**如果你设置为返回JSON格式的数据，那么在浏览器上访问的最初那个地址就不在执行。**</font>
 
 当前版本号：`f3f1ae3d5327316cfad3b93c9c65a20627fc6608`
+
+源码地址：[https://github.com/gl-stars/springSecurity-example.git](https://github.com/gl-stars/springSecurity-example.git)
+
